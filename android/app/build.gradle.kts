@@ -54,17 +54,12 @@ android {
 
     flavorDimensions += "default"
     productFlavors {
-        create("production") {
+        create("prod") {
             dimension = "default"
             applicationIdSuffix = ""
             manifestPlaceholders["appName"] = "Cal"
         }
-        create("staging") {
-            dimension = "default"
-            applicationIdSuffix = ".stg"
-            manifestPlaceholders["appName"] = "[STG] Cal"
-        }
-        create("development") {
+        create("dev") {
             dimension = "default"
             applicationIdSuffix = ".dev"
             manifestPlaceholders["appName"] = "[DEV] Cal"

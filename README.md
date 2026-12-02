@@ -12,23 +12,19 @@ A calendar app.
 
 ## Getting Started 🚀
 
-This project contains 3 flavors:
+This project contains 2 flavors:
 
-- development
-- staging
-- production
+- dev
+- prod
 
 To run the desired flavor either use the launch configuration in VSCode/Android Studio or use the following commands:
 
 ```sh
 # Development
-$ flutter run --flavor development --target lib/main_development.dart
-
-# Staging
-$ flutter run --flavor staging --target lib/main_staging.dart
+$ flutter run --flavor dev --target lib/main_dev.dart
 
 # Production
-$ flutter run --flavor production --target lib/main_production.dart
+$ flutter run --flavor prod --target lib/main_prod.dart
 ```
 
 _\*Cal works on iOS, Android, Web, macOS, Linux, and Windows._
